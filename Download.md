@@ -1,0 +1,4 @@
+ - The `X-Wii-Download-Interval` header is respected with downloaded files via the scheduler. It takes an amount of time in minutes (i.e `30` means every 30 minutes).
+ - `X-Wii-Id` seems to exist, "restricting" the Wii who downloads. This is in standard Wii Mail ID format, so `w<16 digit friend code>`. It seems the Wii will just cancel that task but continue to try again later.
+ - `If-Modified-Since` is respected, and the Wii will not download again if it's detected to not have changed.
+- A string inside the download routine (`Detected AKAMAI's cache refreshing.`) seems to suggest the Wii checks for that, however it's done.
