@@ -2,4 +2,5 @@
 * [[Home]]
 * Headers
   * [[Download]]
-  * [[Mail]]
+  * [[Mail System]]
+  * [[Mail Content]]
